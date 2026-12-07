@@ -9,4 +9,4 @@ Home Assistant is optional.
 - Website: [fluxling.org](https://fluxling.org)
 - Documentation (German and English): [docs.fluxling.org](https://docs.fluxling.org)
 
-Fluxling is free software under the MIT license. The source code will be published here soon.
+Fluxling is free software under the GNU AGPL-3.0. The source code will be published here soon.

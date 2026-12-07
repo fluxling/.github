@@ -1,5 +1,3 @@
-<img src="logo.svg" alt="Glimmling, the Fluxling mascot" width="96" align="right">
-
 # Fluxling
 
 **Local, universal home energy management.**
